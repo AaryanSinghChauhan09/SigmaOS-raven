@@ -1,6 +1,6 @@
 ---
 name: sigmaos-raven-maintenance
-description: Maintain SigmaOS-raven (system): Raven sandboxed application environment for SigmaOS
+description: "Maintain SigmaOS-raven (system): Raven sandboxed application environment for SigmaOS"
 ---
 
 # SigmaOS-raven Maintenance & Parity Skill
