@@ -3,6 +3,7 @@ name = "SigmaOS-raven"
 version = "0.1.0"
 category = "app-environment"
 description = "Raven sandboxed application environment for SigmaOS"
+license = "GPL-3.0-or-later"
 
 [consolidation]
 status = "consolidated"
